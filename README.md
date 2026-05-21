@@ -1,2 +1,9 @@
-# python-log-file-reader
-A simple Python project that reads and analyzes log files using file handling and exception handling concepts.
+# Python File Organizer Automation
+
+## Description
+This project automatically organizes files into folders based on their extensions using Python automation.
+
+## Technologies Used
+- Python
+- os module
+- shutil module
